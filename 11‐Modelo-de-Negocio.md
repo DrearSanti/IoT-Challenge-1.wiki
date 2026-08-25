@@ -53,21 +53,6 @@ Estas organizaciones administran directamente puntos de almacenamiento y carecen
 
 La estructura es **intensiva en costo variable por unidad y ligera en costo fijo**, característica favorable para un despliegue incremental: no requiere una inversión inicial elevada que deba amortizarse con un volumen mínimo.
 
-### Costo de materiales del prototipo
-
-| Componente | Costo aproximado (COP) |
-|---|---|
-| Arduino UNO R3 | [Completar] |
-| BME280 | [Completar] |
-| AJ-SR04M | [Completar] |
-| TCS230 | [Completar] |
-| LCD 16x2 con expansor I2C | [Completar] |
-| Buzzer activo | [Completar] |
-| LEDs, resistencias y pulsadores | [Completar] |
-| Carcasa plástica | [Completar] |
-| Protoboard y cableado | [Completar] |
-| **Total** | **[Completar]** |
-
 ---
 
 ## 4. Fuentes de ingreso y modelos de sostenibilidad
