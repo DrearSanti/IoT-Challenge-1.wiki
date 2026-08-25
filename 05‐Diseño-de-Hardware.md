@@ -193,10 +193,10 @@ La solución adoptada separa interior y exterior dentro de un mismo encerramient
 ### 5.3 Montaje interno
 
 <p align="center">
-  <img src="ruta/montaje-interno.jpg" width="380" alt="Interior de la carcasa">
+  <img src="https://github.com/user-attachments/assets/c8c9b759-65c7-4601-bdb4-78ef408a27d6" " width="430" alt="Interior de la carcasa">
 </p>
 
-*Disposición interna: microcontrolador en la parte inferior, protoboard con el cableado de distribución en la parte superior, y buzzer alojado en el costado izquierdo. La densidad del cableado evidencia una de las dificultades constructivas documentadas en la página de problemas y soluciones.*
+<p align="center"><em>Disposición interna: microcontrolador en la parte inferior, protoboard con el cableado de distribución en la parte superior, y buzzer alojado en el costado izquierdo. La densidad del cableado evidencia una de las dificultades constructivas documentadas en la página de problemas y soluciones.</em></p>
 
 La distribución interna prioriza el acceso al conector de programación del microcontrolador, dado que el prototipo requiere recarga de firmware durante la etapa de calibración.
 
