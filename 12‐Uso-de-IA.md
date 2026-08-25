@@ -10,8 +10,8 @@ Esta página se incluye en cumplimiento del requisito establecido en el enunciad
 |---|---|
 | Asistente utilizado | Claude (Anthropic) |
 | Modalidad de acceso | Interfaz web de conversación |
-| Periodo de uso | [Completar: rango de fechas en que se consultó el asistente, por ejemplo "del 14 al 25 de agosto de 2026"] |
-| Integrantes que lo consultaron | [Completar: nombres de quienes interactuaron con la herramienta] |
+| Periodo de uso |  14 al 25 de agosto de 2026 |
+| Integrantes que lo consultaron | [Santiago Pulido, Esteban Sequeda, Santiago Esobar] |
 
 ---
 
