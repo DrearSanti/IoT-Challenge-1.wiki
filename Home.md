@@ -140,7 +140,7 @@ El detalle de roles, actividades y contribuciones individuales de cada integrant
 
 ## Video Demostrativo
 
-[Enlace al video demostrativo de la etapa de validación del prototipo funcional]
+Por grabar
 
 ## Nota
 
