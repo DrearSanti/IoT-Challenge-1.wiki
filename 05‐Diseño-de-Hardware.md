@@ -186,12 +186,6 @@ La solución adoptada separa interior y exterior dentro de un mismo encerramient
 <p align="center"><em>Cara lateral externa. A la izquierda el BME280, expuesto al aire para medir las condiciones atmosféricas reales. A la derecha el transductor ultrasónico, orientado hacia el punto de medición del nivel.</em></p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e3cc88aa-aac9-4267-8ee9-bf716f5b031a" width="430" alt="*Transductor de luminosidad montado en la cara inferior de la carcasa. Durante la validación en laboratorio, la variación de esta entrada se genera mediante una fuente luminosa controlada.*">
-</p>
-
-*Cara lateral externa. A la izquierda el BME280, expuesto al aire para medir las condiciones atmosféricas reales. A la derecha el transductor ultrasónico, orientado hacia el punto de medición del nivel.*
-
-<p align="center">
   <img src="ruta/tcs230-montaje.jpg" width="430" alt="Transductor de luminosidad en la cara inferior">
 </p>
 
