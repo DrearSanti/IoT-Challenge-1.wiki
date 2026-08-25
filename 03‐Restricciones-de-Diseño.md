@@ -2,7 +2,7 @@
 
 La identificación explícita de restricciones constituye el punto de partida del diseño. Cada decisión técnica documentada en las páginas siguientes responde a una o varias de las limitaciones descritas aquí, y no a una preferencia arbitraria.
 
-Las restricciones se agrupan en seis dimensiones.
+Las restricciones se agrupan en seis dimensiones:
 
 ---
 
