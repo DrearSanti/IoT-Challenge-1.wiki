@@ -205,10 +205,10 @@ La distribución interna prioriza el acceso al conector de programación del mic
 ## 6. Esquemático
 
 <p align="center">
-  <img src="esquematico-conexiones.svg" width="820" alt="Esquemático de conexiones del prototipo">
+  <img src="https://github.com/user-attachments/assets/d490f381-b077-49ec-9201-1f075f5cfb60" width="430" alt="Esquemático de conexiones del prototipo">
 </p>
 
-*Esquemático de conexiones del prototipo. Las líneas en verde azulado corresponden al bus I2C compartido, las rojizas a los transductores sobre pines digitales dedicados, y las ámbar a los elementos de notificación e interacción.*
+<p align="center"><em>Esquemático de conexiones del prototipo. Las líneas en verde azulado corresponden al bus I2C compartido, las rojizas a los transductores sobre pines digitales dedicados, y las ámbar a los elementos de notificación e interacción.</em></p>
 
 El esquemático refleja tres características de la arquitectura eléctrica que conviene destacar.
 
