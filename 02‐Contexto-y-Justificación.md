@@ -30,7 +30,7 @@ Desarrollar un prototipo funcional de un sistema IoT de bajo costo para monitore
 
 ### Pregunta guía
 
-Cómo diseñar un sistema IoT que mida y analice en tiempo real el nivel y caudal del agua, la evaporación potencial y variables meteorológicas —radiación solar, temperatura, humedad y presión atmosférica— en la región Sabana Centro, que combine múltiples señales ambientales críticas mediante lógica de fusión para generar alertas válidas, y que emita alertas tempranas in situ a las autoridades locales de manera efectiva, sin el uso de redes de comunicación convencionales.
+Cómo diseñar un sistema IoT que mida y analice en tiempo real el nivel y caudal del agua, la evaporación potencial y variables meteorológicas —radiación solar, temperatura, humedad y presión atmosférica en la región Sabana Centro, que combine múltiples señales ambientales críticas mediante lógica de fusión para generar alertas válidas, y que emita alertas tempranas in situ a las autoridades locales de manera efectiva, sin el uso de redes de comunicación convencionales.
 
 ## Justificación
 
@@ -48,7 +48,7 @@ Esa diferencia de escala no es un detalle: una cuenca puede presentar indicadore
 
 El valor diferencial del sistema no reside en medir el nivel de agua, ni en medir la temperatura, ni en medir la radiación solar de forma independiente. Reside en detectar la coincidencia temporal de esas condiciones.
 
-Un descenso de nivel bajo condiciones de calor extremo, aire seco y alta radiación constituye un escenario de riesgo cualitativamente distinto a un descenso de igual magnitud en condiciones frescas y húmedas. El primero anticipa una continuación acelerada de la pérdida por evaporación; el segundo puede corresponder a un consumo puntual que se recupera.
+Un descenso de nivel bajo condiciones de calor extremo, aire seco y alta radiación constituye un escenario de riesgo cualitativamente distinto a un descenso de igual magnitud en condiciones frescas y húmedas. El primero anticipa una continuación acelerada de la pérdida por evaporación, el segundo puede corresponder a un consumo puntual que se recupera.
 
 Ningún sensor por separado captura esa distinción. Solo la fusión de las cuatro señales permite emitir un juicio de riesgo que incorpore el contexto meteorológico en el que ocurre la variación del nivel.
 
