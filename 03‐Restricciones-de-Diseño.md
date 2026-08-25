@@ -40,15 +40,16 @@ El enunciado establece explícitamente el bajo costo como requisito, orientando 
 
 | Componente | Costo aproximado (COP) |
 |---|---|
-| Arduino UNO R3 | [Completar] |
-| BME280 | [Completar] |
-| AJ-SR04M | [Completar] |
-| TCS230 | [Completar] |
-| LCD 16x2 con backpack I2C | [Completar] |
-| Buzzer activo | [Completar] |
-| LEDs, resistencias y pulsadores | [Completar] |
-| Protoboard y cableado | [Completar] |
-| **Total** | **[Completar]** |
+| Arduino UNO R3 | 50000 Aprox |
+| BME280 | 24000 |
+| AJ-SR04M | 35000 |
+| TCS230 | 29000 |
+| LCD 16x2 con backpack I2C | 21000 |
+| Buzzer activo | 1200 aprox |
+| LEDs | 3000 |
+| Pulsadores x2 | 1600 |
+| Cables Jumper | 20000 |
+| Fuente/Alimentación de 5V  | 11000 |
 
 ### Decisiones condicionadas por el costo
 
