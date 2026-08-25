@@ -182,8 +182,10 @@ La solución adoptada separa interior y exterior dentro de un mismo encerramient
 *Tapa frontal del prototipo, con los tres indicadores luminosos en la parte superior, la pantalla en el centro y los dos pulsadores de navegación en la parte inferior.*
 
 <p align="center">
-  <img src="ruta/carcasa-sensores-externos.jpg" width="430" alt="Vista lateral con sensores externos">
+  <img src="https://github.com/user-attachments/assets/d3c5ba38-db80-46b1-b40a-01475d941464" width="430" alt="Cara lateral externa con el BME280 y el transductor ultrasónico">
 </p>
+
+<p align="center"><em>Cara lateral externa. A la izquierda el BME280, expuesto al aire para medir las condiciones atmosféricas reales. A la derecha el transductor ultrasónico, orientado hacia el punto de medición del nivel.</em></p>
 
 *Cara lateral externa. A la izquierda el BME280, expuesto al aire para medir las condiciones atmosféricas reales. A la derecha el transductor ultrasónico, orientado hacia el punto de medición del nivel.*
 
