@@ -173,7 +173,8 @@ La solución adoptada separa interior y exterior dentro de un mismo encerramient
 | Cara inferior externa | Transductor de luminosidad |
 | Tapa frontal | Pantalla, indicadores luminosos y pulsadores |
 
-![Vista frontal del prototipo terminado](ruta/prototipo-terminado.jpg)
+Vista frontal del prototipo terminado
+<img width="1200" height="1600" alt="WhatsApp Image 2026-08-24 at 18 53 18" src="https://github.com/user-attachments/assets/b2fd8909-6839-4841-8529-0db3501c5bdc" />
 
 *Tapa frontal del prototipo, con los tres indicadores luminosos en la parte superior, la pantalla en el centro y los dos pulsadores de navegación en la parte inferior.*
 
