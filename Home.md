@@ -45,13 +45,19 @@ Adicionalmente, el sistema implementa dos evaluaciones de riesgo que operan en p
 
 ## Navegación de la Wiki
 
-- [[Resumen General, Motivación y Justificación](https://claude.ai/chat/1.-Resumen-General)](1.-Resumen-General)
-- [[Solución Propuesta](https://claude.ai/chat/2.-Solucion-Propuesta)](2.-Solucion-Propuesta)
-- [[Configuración Experimental, Resultados y Análisis](https://claude.ai/chat/3.-Configuracion-Experimental)](3.-Configuracion-Experimental)
-- [[Autoevaluación del Protocolo de Pruebas](https://claude.ai/chat/4.-Autoevaluacion)](4.-Autoevaluacion)
-- [[Conclusiones, Retos y Trabajo Futuro](https://claude.ai/chat/5.-Conclusiones)](5.-Conclusiones)
-- [[Anexos](https://claude.ai/chat/6.-Anexos)](6.-Anexos)
-- [[Uso de Inteligencia Artificial](https://claude.ai/chat/7.-Uso-de-IA)](7.-Uso-de-IA)
+- [[02-Contexto y Justificación]]
+- [[03-Restricciones de Diseño]]
+- [[04-Arquitectura del sistema]]
+- [[05-Diseño de Hardware]]
+- [[06-Diseño de Software]]
+- [[07-Lógica de Fusión y Alertas]]
+- [[08-Pruebas y Resultados]]
+- [[09-Problemas y Soluciones]]
+- [[10-Autoevaluación]]
+- [[11-Modelo de Negocio]]
+- [[12-Uso de IA]]
+- [[13-Conclusiones y Trabajo Futuro]]
+- [[14-Anexos y Referencias]]
 
 ## Equipo de Trabajo
 
