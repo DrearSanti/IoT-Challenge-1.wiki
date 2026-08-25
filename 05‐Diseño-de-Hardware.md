@@ -174,8 +174,10 @@ La solución adoptada separa interior y exterior dentro de un mismo encerramient
 | Tapa frontal | Pantalla, indicadores luminosos y pulsadores |
 
 <p align="center">
-  <img src="ruta/prototipo-terminado.jpg" width="380" alt="Vista frontal del prototipo terminado">
+  <img src="https://github.com/user-attachments/assets/7fe7180a-7674-4fb4-b09b-d270f16c4896" width="380" alt="Vista frontal del prototipo terminado">
 </p>
+
+<p align="center"><em>Tapa frontal del prototipo, con los tres indicadores luminosos en la parte superior, la pantalla en el centro y los dos pulsadores de navegación en la parte inferior.</em></p>
 
 *Tapa frontal del prototipo, con los tres indicadores luminosos en la parte superior, la pantalla en el centro y los dos pulsadores de navegación en la parte inferior.*
 
