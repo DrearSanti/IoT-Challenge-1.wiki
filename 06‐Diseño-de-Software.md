@@ -374,10 +374,10 @@ El arranque ejecuta una secuencia de autodiagnóstico antes de entrar en operaci
 
 ## 7. Consumo de recursos
 
-| Recurso | Utilizado | Disponible | Porcentaje |
+| Recurso | Utilizado | Disponible |
 |---|---|---|---|
-| Memoria de programa | [Completar] | 32256 bytes | [Completar] |
-| Memoria de datos | [Completar] | 2048 bytes | [Completar] |
-| Memoria no volátil | Aproximadamente 101 bytes | 1024 bytes | Aproximadamente 10 % |
+| Memoria de programa | [Completar] | 32256 bytes | 
+| Memoria de datos | [Completar] | 2048 bytes |
+| Memoria no volátil | Aproximadamente 101 bytes | 1024 bytes | 
 
 El consumo de memoria no volátil corresponde a cuatro registros de periodo más el puntero del buffer circular. El margen disponible permitiría ampliar el histórico a más periodos si el resto de recursos lo permitiera.
