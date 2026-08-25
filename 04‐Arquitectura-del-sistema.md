@@ -1,6 +1,6 @@
 # 04 - Arquitectura del Sistema
 
-Esta página describe la organización estructural del prototipo: cómo se distribuyen sus componentes, cómo fluye la información entre ellos y qué criterios sustentan esa organización.
+En esta sección se describe la organización estructural del prototipo: cómo se distribuyen sus componentes, cómo fluye la información entre ellos y qué criterios sustentan esa organización.
 
 ---
 
