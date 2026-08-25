@@ -140,7 +140,7 @@ El detalle de roles, actividades y contribuciones individuales de cada integrant
 
 ## Video Demostrativo
 
-Por grabar
+https://youtu.be/1XsSaVx_jgE
 
 ## Nota
 
