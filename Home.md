@@ -55,8 +55,9 @@ Adicionalmente, el sistema implementa dos evaluaciones de riesgo que operan en p
 
 ## Equipo de Trabajo
 
+- Esteban Sequeda
+- Santiago Pulido
 - Santiago Escobar
-- [Nombre del segundo integrante]
 
 El detalle de roles, actividades y contribuciones individuales se encuentra documentado en la sección de Anexos.
 
