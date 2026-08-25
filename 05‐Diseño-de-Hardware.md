@@ -179,13 +179,15 @@ La solución adoptada separa interior y exterior dentro de un mismo encerramient
 
 <p align="center"><em>Tapa frontal del prototipo, con los tres indicadores luminosos en la parte superior, la pantalla en el centro y los dos pulsadores de navegación en la parte inferior.</em></p>
 
-*Tapa frontal del prototipo, con los tres indicadores luminosos en la parte superior, la pantalla en el centro y los dos pulsadores de navegación en la parte inferior.*
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d3c5ba38-db80-46b1-b40a-01475d941464" width="430" alt="Cara lateral externa con el BME280 y el transductor ultrasónico">
+  <img src="https://github.com/user-attachments/assets/d3c5ba38-db80-46b1-b40a-01475d941464" width="430" alt="Cara lateral externa con el BME280 y el transductor ultrasónico, expuesto al aire para medir las condiciones atmosféricas reales.">
 </p>
 
 <p align="center"><em>Cara lateral externa. A la izquierda el BME280, expuesto al aire para medir las condiciones atmosféricas reales. A la derecha el transductor ultrasónico, orientado hacia el punto de medición del nivel.</em></p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e3cc88aa-aac9-4267-8ee9-bf716f5b031a" width="430" alt="*Transductor de luminosidad montado en la cara inferior de la carcasa. Durante la validación en laboratorio, la variación de esta entrada se genera mediante una fuente luminosa controlada.*">
+</p>
 
 *Cara lateral externa. A la izquierda el BME280, expuesto al aire para medir las condiciones atmosféricas reales. A la derecha el transductor ultrasónico, orientado hacia el punto de medición del nivel.*
 
