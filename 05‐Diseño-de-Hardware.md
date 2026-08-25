@@ -173,23 +173,29 @@ La solución adoptada separa interior y exterior dentro de un mismo encerramient
 | Cara inferior externa | Transductor de luminosidad |
 | Tapa frontal | Pantalla, indicadores luminosos y pulsadores |
 
-Vista frontal del prototipo terminado
-<img width="1200" height="1600" alt="WhatsApp Image 2026-08-24 at 18 53 18" src="https://github.com/user-attachments/assets/b2fd8909-6839-4841-8529-0db3501c5bdc" />
-
+<p align="center">
+  <img src="ruta/prototipo-terminado.jpg" width="380" alt="Vista frontal del prototipo terminado">
+</p>
 
 *Tapa frontal del prototipo, con los tres indicadores luminosos en la parte superior, la pantalla en el centro y los dos pulsadores de navegación en la parte inferior.*
 
-![Vista lateral con sensores externos](ruta/carcasa-sensores-externos.jpg)
+<p align="center">
+  <img src="ruta/carcasa-sensores-externos.jpg" width="430" alt="Vista lateral con sensores externos">
+</p>
 
 *Cara lateral externa. A la izquierda el BME280, expuesto al aire para medir las condiciones atmosféricas reales. A la derecha el transductor ultrasónico, orientado hacia el punto de medición del nivel.*
 
-![Transductor de luminosidad en la cara inferior](ruta/tcs230-montaje.jpg)
+<p align="center">
+  <img src="ruta/tcs230-montaje.jpg" width="430" alt="Transductor de luminosidad en la cara inferior">
+</p>
 
 *Transductor de luminosidad montado en la cara inferior de la carcasa. Durante la validación en laboratorio, la variación de esta entrada se genera mediante una fuente luminosa controlada.*
 
 ### 5.3 Montaje interno
 
-![Interior de la carcasa](ruta/montaje-interno.jpg)
+<p align="center">
+  <img src="ruta/montaje-interno.jpg" width="380" alt="Interior de la carcasa">
+</p>
 
 *Disposición interna: microcontrolador en la parte inferior, protoboard con el cableado de distribución en la parte superior, y buzzer alojado en el costado izquierdo. La densidad del cableado evidencia una de las dificultades constructivas documentadas en la página de problemas y soluciones.*
 
@@ -199,9 +205,19 @@ La distribución interna prioriza el acceso al conector de programación del mic
 
 ## 6. Esquemático
 
-[Insertar esquemático de conexiones generado en Fritzing, Wokwi o herramienta equivalente]
+<p align="center">
+  <img src="esquematico-conexiones.svg" width="820" alt="Esquemático de conexiones del prototipo">
+</p>
 
-*Esquemático de conexiones del prototipo.*
+*Esquemático de conexiones del prototipo. Las líneas en verde azulado corresponden al bus I2C compartido, las rojizas a los transductores sobre pines digitales dedicados, y las ámbar a los elementos de notificación e interacción.*
+
+El esquemático refleja tres características de la arquitectura eléctrica que conviene destacar.
+
+**Convergencia del bus I2C:** el sensor meteorológico y la pantalla no se conectan al microcontrolador por trayectos independientes, sino que ambos convergen sobre el mismo par de líneas. La línea discontinua superior representa esa compartición.
+
+**Confluencia en el pin D9:** el indicador rojo y el buzzer comparten el mismo pin de salida, de modo que ambos elementos responden simultáneamente a la misma señal.
+
+**Configuración por cableado fijo:** los terminales S0 y OE del transductor de luminosidad no se conectan al microcontrolador sino directamente a alimentación y referencia, dado que su valor no cambia en tiempo de ejecución.
 
 ---
 
